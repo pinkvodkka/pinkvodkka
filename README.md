@@ -1,6 +1,6 @@
 <div align="center">
   <h1><i>money is the symbol for love.</i></h1>
-  <p>they call me &nbsp;<b><i>igor</i></b>. &nbsp;&nbsp;it / its. no they/them.
+  <p>they call me &nbsp;<b><i>igor</i></b>. &nbsp;&nbsp;it / its. &nbsp;no they/them.
     
   chronically afk. 
   <br>chances are i won't see your messages at all unless you whisper me.
