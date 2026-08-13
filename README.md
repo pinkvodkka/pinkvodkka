@@ -4,8 +4,8 @@
     
   chronically afk. 
   <br>chances are i won't see your messages at all unless you whisper me.
-    
-  <br>i get a bit nervous talking to new people, but i swear i'm friendly.
+  
+  i get a bit nervous talking to new people, but i swear i'm friendly.
   <br>feel free to approach me. i like making new friends.
 
   <br><img src="https://komarev.com/ghpvc/?username=IIllIIllIIllII&style=flat&label=visitors&color=red">
