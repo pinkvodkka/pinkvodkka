@@ -8,7 +8,7 @@
   i get a bit nervous talking to new people, but i swear i'm friendly.
   <br>feel free to approach me. i like making new friends.
 
-  i often play while drunk. if that makes you uncomfortable please refrain from interacting with me.
+  i love my partner <3 you'll mostly see me sitting around them.
 
   <br><img src="https://komarev.com/ghpvc/?username=IIllIIllIIllII&style=flat&label=visitors&color=red">
 </div>
